@@ -1,2 +1,2 @@
-# ism2411-lab14
-Lab assignment for lab 14
+# ISM2411 Lab 14 — Clean a Messy Sales CSV
+Abigail Alvarez
